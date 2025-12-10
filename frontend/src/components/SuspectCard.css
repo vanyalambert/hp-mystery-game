@@ -1,0 +1,101 @@
+.suspect-card {
+  background: #1b1b2f;
+  border: 2px solid #d4af37;
+  border-radius: 12px;
+  width: 260px;
+  padding: 20px;
+  margin: 15px;
+  text-align: center;
+  color: #f8f0c6;
+  font-family: "Georgia";
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+  transition: transform 0.2s ease;
+}
+
+.suspect-card:hover {
+  transform: scale(1.03);
+}
+
+.suspect-buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.suspect-card h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+  color: #ffd700;
+}
+
+.suspect-card {
+  background: rgba(255, 240, 200, 0.1);
+  border: 2px solid #a88f5f;
+  padding: 18px;
+  width: 260px;
+  margin: 12px;
+  border-radius: 12px;
+  font-family: "Cinzel", serif;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Golden magical glow on hover */
+.suspect-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 15px gold, 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+/* Flash effect */
+.flash-dark {
+  animation: darkFlash 0.3s ease-out;
+}
+
+@keyframes darkFlash {
+  0% {
+    box-shadow: 0 0 0px #000;
+    background-color: rgba(0, 0, 0, 0.0);
+  }
+  50% {
+    box-shadow: 0 0 25px #8b0000, 0 0 50px #300;
+    background-color: rgba(50, 0, 0, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 0px #000;
+    background-color: rgba(0, 0, 0, 0.0);
+  }
+}
+
+.suspect-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.suspect-buttons button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+/* Interview button */
+.suspect-buttons button:first-child {
+  background: #34495e;
+  color: white;
+}
+.suspect-buttons button:first-child:hover {
+  background: #4a6a89;
+}
+
+/* Accuse button */
+.accuse-btn {
+  background: #8b0000;
+  color: white;
+}
+.accuse-btn:hover {
+  background: #b30000;
+  box-shadow: 0 0 12px red;
+}

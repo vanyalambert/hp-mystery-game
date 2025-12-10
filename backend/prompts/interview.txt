@@ -1,0 +1,7 @@
+Generate interview dialogue.
+
+Blueprint:
+{blueprint}
+
+Suspect interviewed: {suspect}
+Player action: interview

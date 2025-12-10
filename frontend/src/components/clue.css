@@ -1,0 +1,20 @@
+.clue-scroll {
+  background: #f7f1d0; /* parchment color */
+  padding: 20px;
+  border: 3px solid #7a5a3a;
+  border-radius: 10px;
+  max-height: 280px;
+  overflow-y: scroll;
+  color: #3a2f0b;
+  margin: 20px 0;
+}
+
+
+.clue-scroll::-webkit-scrollbar {
+  width: 10px;
+}
+
+.clue-scroll::-webkit-scrollbar-thumb {
+  background: #c8a36a;
+  border-radius: 10px;
+}

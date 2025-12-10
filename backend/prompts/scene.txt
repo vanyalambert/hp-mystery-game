@@ -1,0 +1,9 @@
+You are generating a story scene for a Harry Potter murder mystery.
+
+DO NOT change the killer or clues.
+Blueprint:
+{blueprint}
+
+Player action: {action}
+
+Write a 200-word scene.

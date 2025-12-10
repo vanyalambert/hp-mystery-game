@@ -1,0 +1,8 @@
+Reveal scene.
+
+If accused == blueprint.killer → confirm guilt.
+Else → show why they are innocent.
+
+Accused: {accused}
+Blueprint:
+{blueprint}

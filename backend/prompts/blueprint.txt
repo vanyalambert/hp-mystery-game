@@ -1,0 +1,31 @@
+You are generating a Harry Potter themed murder mystery.
+
+RULES:
+- 1 victim (different for each story)
+- Exactly 4 suspects
+- Exactly 6 clues
+- Exactly 4 locations
+- Choose exactly ONE killer
+- Killer MUST have strongest motive
+- All clues must point to killer or create red herrings
+
+When generating clues:
+- Include EXACTLY 6 total clues.
+- Only 2 clues should strongly point to the real killer.
+- 3 clues must be red herrings pointing to OTHER suspects.
+- 1 clue must be ambiguous or misleading.
+- Do NOT make all clues point to the killer.
+- Red herrings must appear believable.
+
+
+Output ONLY JSON:
+{
+  "victim": {...},
+  "suspects": [...],
+  "killer": "name",
+  "clues": [...],
+  "locations": [...],
+  "crime_method": "..."
+}
+
+Seed: {seed}

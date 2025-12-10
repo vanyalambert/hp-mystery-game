@@ -1,0 +1,69 @@
+
+Vanya Lambert <vanyalambert24@gmail.com>
+1:29 AM (0 minutes ago)
+to me
+
+##########################################
+# Node / React
+##########################################
+node_modules/
+build/
+dist/
+*.env
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# React cache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+.next/
+out/
+
+##########################################
+# Python
+##########################################
+# Virtual environments
+env/
+venv/
+ENV/
+VENV/
+backend/env/
+backend/venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Django / Flask / FastAPI temp (harmless even if unused)
+*.sqlite3
+instance/
+*.db
+
+##########################################
+# System / Editor files
+##########################################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+##########################################
+# Others
+##########################################
+*.log
